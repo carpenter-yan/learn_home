@@ -66,6 +66,31 @@
 
 - “排查过启动耗时，定位到某个 Bean 在 `@PostConstruct` 里做了远程调用。”
 
+
+## 、先把 12 步完整列出（面试问到就直接说）
+```
+public void refresh() throws BeansException, IllegalStateException {
+    synchronized (this.startupShutdownMonitor) {
+        prepareRefresh();                                  // ① 准备
+        ConfigurableListableBeanFactory bf = obtainFreshBeanFactory();  // ② 创建 BeanFactory
+        prepareBeanFactory(bf);                            // ③ 配置 BeanFactory
+
+        try {
+            postProcessBeanFactory(bf);                    // ④ 子类扩展点
+            invokeBeanFactoryPostProcessors(bf);           // ⑤ 执行 BFPP ★
+            registerBeanPostProcessors(bf);                // ⑥ 注册 BPP ★
+            initMessageSource();                           // ⑦ 国际化
+            initApplicationEventMulticaster();             // ⑧ 事件多播器
+            onRefresh();                                   // ⑨ 子类扩展点 ★
+            registerListeners();                           // ⑩ 注册监听器
+            finishBeanFactoryInitialization(bf);           // ⑪ 造所有单例 Bean ★
+            finishRefresh();                               // ⑫ 收尾发事件
+        } catch (BeansException ex) { ... }
+        finally { resetCommonCaches(); }
+    }
+}
+```
+
 ---
 
 ## 卡 2　Bean 生命周期四阶段　★★★★★
