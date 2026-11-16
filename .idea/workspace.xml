@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b07ab1e7-b681-4e96-b2a8-15047668affc" name="Default Changelist" comment="增加框架类">
+    <list default="true" id="b07ab1e7-b681-4e96-b2a8-15047668affc" name="Default Changelist" comment="修改spring面试点">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/10_spring.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_total/10_spring.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -943,7 +942,7 @@
       <option name="project" value="LOCAL" />
       <updated>1699688707787</updated>
     </task>
-    <option name="localTasksCounter" value="226" />
+    <option name="localTasksCounter" value="227" />
     <servers />
   </component>
   <component name="TestHistory">
@@ -1123,7 +1122,6 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/.." />
     </ignored-roots>
-    <MESSAGE value="增加redis内容01" />
     <MESSAGE value="增加redis内容02" />
     <MESSAGE value="增加redis内容03" />
     <MESSAGE value="增加Java基础和集合" />
@@ -1148,7 +1146,8 @@
     <MESSAGE value="修改java线程面试题" />
     <MESSAGE value="增加设计模式" />
     <MESSAGE value="增加框架类" />
-    <option name="LAST_COMMIT_MESSAGE" value="增加框架类" />
+    <MESSAGE value="修改spring面试点" />
+    <option name="LAST_COMMIT_MESSAGE" value="修改spring面试点" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
