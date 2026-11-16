@@ -119,13 +119,65 @@ public void refresh() throws BeansException, IllegalStateException {
 追问：Aware 接口在什么时候被调？
 
 - `BeanNameAware` / `BeanFactoryAware` 在**初始化阶段最前面**被调。
-- `ApplicationContextAware` 更早，**在 `invokeAwareMethods` 里**。
+- **`ApplicationContextAware` 也在 `invokeAwareMethods` 之后、`@PostConstruct` 之前**，**但由 BPP 执行**
 - **`@Autowired` 是在 `populateBean`（第二阶段）处理的**，不是初始化阶段。
 - 关键洞察：**属性注入早于 `@PostConstruct`**，所以 `@PostConstruct` 里可以放心用注入的依赖。
 
 **项目钩子**
 
 - “在 Bean 初始化前后用 `BeanPostProcessor` 做动态代理替换，实现自定义切面。”
+
+getBean
+└─ doGetBean
+└─ createBean
+├─ ① resolveBeforeInstantiation
+│     InstantiationAwareBeanPostProcessor.postProcessBeforeInstantiation
+│     返回非 null 就短路，直接用它（极少用）
+│
+└─ doCreateBean
+├─ ② createBeanInstance
+│     · 普通构造器
+│     · @Autowired 构造器注入 ←── 注意：注入发生在这里
+│
+├─ addSingletonFactory
+│     提前暴露 ObjectFactory（三级缓存，解决循环依赖）
+│
+├─ ③ populateBean
+│     · AutowiredAnnotationBeanPostProcessor.postProcessProperties
+│       → 字段注入 / setter 注入
+│
+├─ ④ initializeBean
+│     ├─ invokeAwareMethods         【3 个 Aware】
+│     ├─ applyBeanPostProcessorsBeforeInitialization
+│     │     ├─ ApplicationContextAwareProcessor 【6 个 Aware】
+│     │     └─ CommonAnnotationBeanPostProcessor 【@PostConstruct】
+│     ├─ invokeInitMethods
+│     │     ├─ InitializingBean.afterPropertiesSet
+│     │     └─ init-method
+│     └─ applyBeanPostProcessorsAfterInitialization
+│           └─ AbstractAutoProxyCreator 【AOP 代理生成】
+│
+├─ registerDisposableBeanIfNecessary
+└─ addSingleton → 放入一级缓存
+
+表格
+
+| 批次 | 接口 | 谁执行的 | 时机 |
+| --- | --- | --- | --- |
+| **第一批（3 个）** | `BeanNameAware`、`BeanClassLoaderAware`、`BeanFactoryAware` | `invokeAwareMethods()` | 初始化最前面 |
+| **第二批（6 个）** | `EnvironmentAware`、`EmbeddedValueResolverAware`、`ResourceLoaderAware`、`ApplicationEventPublisherAware`、`MessageSourceAware`、`ApplicationContextAware` | `ApplicationContextAwareProcessor`（BPP） | BPP.before 链的第一个 |
+| **第三批（1 个）** | `BeanPostProcessor` 相关的 `Aware` | 各自对应 | 视实现 |
+
++实例化
++属性注入
++++调用3个aware接口
+++BPP.before
++++调用afterPropertiesSet方法
++初始化
+++BPP.after
++使用Bean
++++调用DisposableBean接口方法
++销毁Bean
 
 ---
 
