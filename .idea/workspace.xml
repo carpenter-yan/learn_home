@@ -4,9 +4,27 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b07ab1e7-b681-4e96-b2a8-15047668affc" name="Default Changelist" comment="薪增面试资料">
+    <list default="true" id="b07ab1e7-b681-4e96-b2a8-15047668affc" name="Default Changelist" comment="调整Bean生命周期">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/10_spring.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_total/10_spring.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/01_java_basic.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/01_java_basic.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/02_java_io.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/02_java_io.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/03_java_collection.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/03_java_collection.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/04_java_thread.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/04_java_thread.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/05_java_jvm.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/05_java_jvm.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/06_design_pattern.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/06_design_pattern.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/10_spring.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/10_spring.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/11_spring_boot.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/11_spring_boot.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/12_spring_cloud.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/12_spring_cloud.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/13_mybatis.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/13_mybatis.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/14_extenal_tool.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/14_extenal_tool.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/20_mysql.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/20_mysql.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/21_redis.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/21_redis.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/22_kafka.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/22_kafka.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/23_elasticsearch.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/23_elasticsearch.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/30_vibecoding.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/30_vibecoding.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/31_agent.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/31_agent.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/40_distruibute.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/40_distruibute.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_total/41_high_performance.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/41_high_performance.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -309,17 +327,20 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Coding/IdealProject/learn_home/learn_note"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Coding\IdealProject\learn_home\learn_note" />
       <recent name="D:\IdeaProjects\learn_home\learn_algr4\src\main\java" />
       <recent name="D:\IdeaProjects\learn_home\learn_protobuf\src\main\resources" />
       <recent name="D:\IdeaProjects\learn_home\learn_protobuf\src\main\java\com\carpenter\yan\learn\protobuf" />
@@ -943,7 +964,7 @@
       <option name="project" value="LOCAL" />
       <updated>1699688707787</updated>
     </task>
-    <option name="localTasksCounter" value="228" />
+    <option name="localTasksCounter" value="229" />
     <servers />
   </component>
   <component name="TestHistory">
@@ -1123,7 +1144,6 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/.." />
     </ignored-roots>
-    <MESSAGE value="增加redis内容03" />
     <MESSAGE value="增加Java基础和集合" />
     <MESSAGE value="增加Java并发1" />
     <MESSAGE value="增加Java并发2" />
@@ -1148,7 +1168,8 @@
     <MESSAGE value="增加框架类" />
     <MESSAGE value="修改spring面试点" />
     <MESSAGE value="薪增面试资料" />
-    <option name="LAST_COMMIT_MESSAGE" value="薪增面试资料" />
+    <MESSAGE value="调整Bean生命周期" />
+    <option name="LAST_COMMIT_MESSAGE" value="调整Bean生命周期" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
