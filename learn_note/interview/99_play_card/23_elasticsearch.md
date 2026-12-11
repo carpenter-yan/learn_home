@@ -1,5 +1,12 @@
 ## Elasticsearch・7 张实战卡（社招高频版）
 
+[ES是什么及其架构](https://www.bilibili.com/video/BV1yb421J7oX/?spm_id_from=333.1387.favlist.content.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
+
+1. ES工作原理  查询、写入
+
+3. 如何提高查询效率
+增加系统缓存、数据预热、冷热分离
+
 ### 主线：一个文档怎么被存进来，怎么被快速搜出去
 
 ```

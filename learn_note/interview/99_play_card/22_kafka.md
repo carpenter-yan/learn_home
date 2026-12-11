@@ -1,3 +1,28 @@
+# 高频问题
+[8分钟讲透Kafka](https://www.bilibili.com/video/BV14nKM6pE6N/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
+[消息队列](https://github.com/doocs/advanced-java)
+
+1. 为什么使用消息队列?引入消息队列有什么优点和缺点?
+解耦、异步、削峰     可用性降低   复杂度提升  一致性问题
+
+2. kafka为什么那么快?
+顺序写  零拷贝
+
+3. 怎么保障消息不丢失?
+(https://www.bilibili.com/video/BV1Co4y1u7iT/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=3)
+
+4. 怎么避免重复消费?
+(https://www.bilibili.com/video/BV1Co4y1u7iT/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=2)
+
+5. 怎么保障顺序消费?
+(https://www.bilibili.com/video/BV1Co4y1u7iT/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=4)
+
+6. 什么是ISR?
+(https://www.bilibili.com/video/BV1Co4y1u7iT/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=5)
+
+7. 消息积压怎么办?
+定原因:消息多还是处理慢 批量处理、加消费者（≤ 分区数）、扩分区、临时新建Topic扩容转移。
+
 ## D 层：Kafka・7 张实战卡（社招高频版）
 
 ### 主线：一条消息从发出，到被正确读走
@@ -278,7 +303,7 @@
 - **先看 lag**：`kafka-consumer-groups.sh --describe --group xxx`。
 - **定位是 “消费慢” 还是 “生产暴增”**—— 看消费 TPS 与生产 TPS 对比。
 - **常见原因**：业务处理重、分区太少、消费者太少、频繁重平衡。
-- **应急手段**：**加消费者（≤ 分区数）、扩分区、批量处理、临时新建 Topic 扩容转移。**
+- **应急手段**：**加消费者（≤ 分区数）、扩分区、批量处理、临时新建 Topic扩容转移。**
 
 **项目钩子**
 

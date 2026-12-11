@@ -2,6 +2,15 @@
 
 ### 主线：一次方法调用怎么变成 SQL，再变回对象
 
+1. #{}和${}区别
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=90)
+
+2. mybatis如何实现分页
+逻辑分页:内存分页   物理分页:sql直接写limit   拦截器增加limit(pageHelper, mybatis-plus)
+
+3. mybatis缓存机制
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=91)
+
 ```
 ① 接口没实现类怎么调   → Mapper 动态代理 + 执行流程   （卡 1）
 ② 参数怎么安全进 SQL   → #{} vs ${}                  （卡 2）★

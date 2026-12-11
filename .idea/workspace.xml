@@ -4,12 +4,11 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b07ab1e7-b681-4e96-b2a8-15047668affc" name="Default Changelist" comment="增加前端手册">
+    <list default="true" id="b07ab1e7-b681-4e96-b2a8-15047668affc" name="Default Changelist" comment="更新mysql, redis面试">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_play_card/10_spring.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/10_spring.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_play_card/20_mysql.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/20_mysql.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_play_card/21_redis.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/21_redis.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/learn_note/前端常用语法手册.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_play_card/13_mybatis.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/13_mybatis.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_play_card/22_kafka.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/22_kafka.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/learn_note/interview/99_play_card/23_elasticsearch.md" beforeDir="false" afterPath="$PROJECT_DIR$/learn_note/interview/99_play_card/23_elasticsearch.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -949,7 +948,7 @@
       <option name="project" value="LOCAL" />
       <updated>1699688707787</updated>
     </task>
-    <option name="localTasksCounter" value="230" />
+    <option name="localTasksCounter" value="231" />
     <servers />
   </component>
   <component name="TestHistory">
@@ -1129,7 +1128,6 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/.." />
     </ignored-roots>
-    <MESSAGE value="增加Java并发1" />
     <MESSAGE value="增加Java并发2" />
     <MESSAGE value="增加Java并发3" />
     <MESSAGE value="增加Java并发4" />
@@ -1154,7 +1152,8 @@
     <MESSAGE value="薪增面试资料" />
     <MESSAGE value="调整Bean生命周期" />
     <MESSAGE value="增加前端手册" />
-    <option name="LAST_COMMIT_MESSAGE" value="增加前端手册" />
+    <MESSAGE value="更新mysql, redis面试" />
+    <option name="LAST_COMMIT_MESSAGE" value="更新mysql, redis面试" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
