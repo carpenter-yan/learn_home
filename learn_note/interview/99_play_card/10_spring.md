@@ -2,6 +2,29 @@
 
 ### 主线：一个 Bean 从生到用，容器做了什么
 
+1. spring中bean的作用域
+single  prototype   web(request, session, global)
+
+2. spring中bean的生命周期
+
+3. @Autowire和@Resource区别
+(https://www.bilibili.com/video/BV1JL411C7Xv/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
+
+4. 怎么解决循环依赖
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=129)
+
+5. Transaction事务传播行为
+required、 required_new
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=131)
+
+6. BeanFactory和FactoryBean区别
+BeanFactory:IOC顶级接口   FactoryBean:自定义生成Bean
+
+7. spring mvc的理解
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=136)
+
+8. 过滤器和拦截器的区别
+filter->servlet->interceptor->controller
 ```
 ① 容器怎么起        → IOC 启动流程 refresh          （卡 1）
 ② Bean 怎么被造     → 生命周期四阶段                 （卡 2）
