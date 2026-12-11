@@ -13,12 +13,12 @@
 
 ```
 ① 怎么快速找到数据    → 索引：B+ 树 / 聚簇 / 最左前缀      （卡 1）★
-② 找到后怎么不读脏的  → 事务 + MVCC + 隔离级别             （卡 2）★
-③ 并发写怎么不打架    → 锁：行锁 / 间隙锁 / 死锁            （卡 3）
-④ 写完怎么保证不丢    → 日志：redo / undo / binlog          （卡 4）★
+② 找到后怎么不读脏的  → 事务 + MVCC + 隔离级别            （卡 2）★
+③ 并发写怎么不打架    → 锁：行锁 / 间隙锁 / 死锁           （卡 3）
+④ 写完怎么保证不丢    → 日志：redo / undo / binlog       （卡 4）★
 ⑤ 单实例扛不住怎么办  → 主从复制 + 读写分离                （卡 5）
-⑥ 单表扛不住怎么办    → 分库分表 + 分布式 ID               （卡 6）
-⑦ SQL 慢怎么查怎么改  → explain + 索引失效 + 深分页         （卡 7）
+⑥ 单表扛不住怎么办    → 分库分表 + 分布式 ID              （卡 6）
+⑦ SQL 慢怎么查怎么改  → explain + 索引失效 + 深分页       （卡 7）
 ```
 
 **开场话术（背下来，30 秒）：**
@@ -78,6 +78,11 @@
 
 - “慢查询通过加联合索引 + 覆盖索引，从 800ms 降到 20ms。”
 
+[mysql为什么使用B+树?](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=105)
+[什么是聚集索引和非聚集索引?](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=99)
+[mysql索引的优缺点?](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=107)
+[索引在什么情况下失效?](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=114)
+[什么情况下不建索引?](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=118)
 ---
 
 ## 卡 2　事务与 MVCC　★★★★★
@@ -113,7 +118,10 @@
 **项目钩子**
 
 - “把隔离级别从 RR 调到 RC，间隙锁少了，死锁率明显下降。”
-
+[mvcc机制讲解](https://www.bilibili.com/video/BV16VVRzuEvL/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
+[mysql事务实现原理?](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=108)
+[mysql如何解决幻读?](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=111)
+[mvcc过程中会加锁吗?](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=115)
 ---
 
 ## 卡 3　锁机制　★★★★★
@@ -149,6 +157,8 @@
 **项目钩子**
 
 - “死锁日志显示两个事务反序更新同一批行，统一加锁顺序后彻底消失。”
+[mysql的7种锁](https://www.bilibili.com/video/BV1asx6zUEge/?spm_id_from=333.1387.favlist.content.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
+[对行锁、间隙锁、临键锁的理解?](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=109)
 
 ---
 
@@ -185,7 +195,8 @@
 **项目钩子**
 
 - “用 binlog 做增量备份 + 主从同步，出事能恢复到任意时间点。”
-
+[undolog，redolog，binlog区别?](https://www.bilibili.com/video/BV19sCnYbEMS/?spm_id_from=333.1387.favlist.content.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
+[binlog和redolog区别?](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=101)
 ---
 
 ## 卡 5　主从复制与读写分离　★★★★
@@ -222,6 +233,8 @@
 
 - “支付回调后的查询强制走主库，避免主从延迟导致状态读不到。”
 
+[主从复制解决什么问题](https://www.bilibili.com/video/BV1xryUzyEia/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
+[主从同步延迟怎么解决](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=103)
 ---
 
 ## 卡 6　分库分表　★★★★
@@ -300,13 +313,6 @@
 **项目钩子**
 
 - “列表页改游标分页，深页从 3 秒降到 30 毫秒。”
-
-18年后端开发经验，可独立完成架构设计、系统重构和优化；统筹小组研发交付，负责任务拆分、代码规范与人才带教；
-熟练微服务、存储优化及AI应用落地，兼顾业务快速迭代与线上高可用保障。
-专业技能：
-1. 精通Java、SpringBoot等后端栈，会Python+LangChain落地AI业务
-2. 熟练MySQL/TiDB/Redis/ES/Hive多类数据存储方案
-3. 掌握Kafka、JMQ等分布式消息中间件
-4. 熟悉行云CI/CD、泰山，可使用DataPilot(Hive/Spark等集成平台)做离线数据开发
-5. 擅长微服务架构、性能调优，能统筹小型研发团队全流程交付
-6. 熟练使用claude code、 codebuddy进行vibecoding开发
+[怎么优化SQL?](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=102)
+[mysql性能调优?](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=119)
+[mysql数据库CPU飙升?](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=104)

@@ -170,11 +170,13 @@ getBean
 
 +实例化
 +属性注入
+--------
 +++调用3个aware接口
 ++BPP.before
 +++调用afterPropertiesSet方法
 +初始化
 ++BPP.after
+--------
 +使用Bean
 +++调用DisposableBean接口方法
 +销毁Bean

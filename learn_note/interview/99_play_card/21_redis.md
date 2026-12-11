@@ -6,7 +6,7 @@
 ① 它凭什么这么快        → 内存 + 单线程 + epoll + 好结构      （卡 1）
 ② 五种类型底层是什么    → SDS / quicklist / listpack / skiplist（卡 2）
 ③ 断电了数据怎么不丢    → RDB / AOF / 混合持久化              （卡 3）★
-④ 主节点挂了怎么办      → 主从 + 哨兵 + Cluster               （卡 4）
+④ 主节点挂了怎么办      → 主从 + 哨兵 + Cluster               （卡 4） 
 ⑤ 缓存和库怎么一致      → 穿透 / 击穿 / 雪崩 / 双写一致性      （卡 5）★
 ⑥ 多节点怎么抢一把锁    → SETNX + Lua + Redisson              （卡 6）★
 ⑦ 内存满了怎么办        → 淘汰策略 + 过期删除 + 大 key        （卡 7）
@@ -69,7 +69,8 @@
 **项目钩子**
 
 - “QPS 打不上去，最后调 `io-threads=4` 从 8 万提到 15 万。”
-
+[redis为什么这么快](https://www.bilibili.com/video/BV1Rv3g6EEqq/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
+[redis为什么这么快?](https://www.bilibili.com/video/BV19tdwBTE1t/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
 ---
 
 ## 卡 2　五种类型与底层编码　★★★★
@@ -149,7 +150,8 @@
 **项目钩子**
 
 - “内存 16G 的实例 fork 时阻塞过 400ms，后来拆成多个小实例。”
-
+[redis持久化机制](https://www.bilibili.com/video/BV1nDwBegEzt/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
+[RDB和AOF的优缺点?](https://www.bilibili.com/video/BV1uKpXzzEqh/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
 ---
 
 ## 卡 4　主从 + 哨兵 + Cluster　★★★★
@@ -185,7 +187,9 @@
 **项目钩子**
 
 - “脑裂导致老主库还在接写，切换后丢了 3 分钟数据，后来加了 `min-replicas-to-write`。”
-
+[为什么要搞主从复制](https://www.bilibili.com/video/BV1AquM6pECR/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
+[主从复制工作原理](https://www.bilibili.com/video/BV16k4y1j7dR/?spm_id_from=333.1387.favlist.content.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
+[哨兵机制和集群区别?](https://www.bilibili.com/video/BV1Ze4y1b7Ep/?spm_id_from=333.1387.favlist.content.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
 ---
 
 ## 卡 5　缓存三大问题 + 双写一致性　★★★★★
@@ -228,7 +232,8 @@
 **项目钩子**
 
 - “商品详情页用逻辑过期 + 互斥重建，热点 key 失效再也没打穿库。”
-
+[怎么保障缓存和数据库一致](https://www.bilibili.com/video/BV1prnq6aEM1/?spm_id_from=333.1387.favlist.content.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
+[缓存穿透和雪崩怎么处理?](https://www.bilibili.com/video/BV1P3411H77i/?spm_id_from=333.1387.favlist.content.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
 ---
 
 ## 卡 6　分布式锁　★★★★★
@@ -262,7 +267,8 @@
 
 **项目钩子**
 
-- “秒杀用 Redisson 锁 + 库存预扣 + 唯一索引兜底，三重防超卖。”
+- “秒杀用 Redisson锁 + 库存预扣 + 唯一索引兜底，三重防超卖。”
+[分布式锁原理](https://www.bilibili.com/video/BV1nk4y1u781/?spm_id_from=333.1387.favlist.content.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
 
 ---
 
@@ -289,7 +295,7 @@
 
 **Q3 源码（30%）**
 
-追问：LRU 是真正的 LRU 吗？大 key 有什么危害？
+追问：LRU 是真正的LRU吗？大 key 有什么危害？
 
 - **不是**—— 是**近似 LRU**，**默认采样 5 个 key（`maxmemory-samples`）**，选最久未用的淘汰。
 - **LFU 是 4.0 加的**，用**计数器 + 时间衰减**，更适合 “少数 key 极热” 的场景。
@@ -299,3 +305,4 @@
 **项目钩子**
 
 - “有个 200MB 的 Hash，`del` 卡了 3 秒，换成 `unlink` 后秒回。”
+[内存淘汰算法和原理?](https://www.bilibili.com/video/BV1G44y1P7zr/?spm_id_from=333.1387.favlist.content.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
