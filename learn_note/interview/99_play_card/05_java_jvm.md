@@ -1,6 +1,21 @@
 # 三、Java 虚拟机（JVM）・9 张实战卡（按主线顺序）
 ## 主线：字节码怎么变成机器码，对象怎么活怎么死
 
+1. 如何理解双亲委派
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=77)
+2. JMM内存模型
+(https://www.bilibili.com/video/BV1eaMAzqEZ4/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
+3. 一个空对象占多少字节
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=81)
+4. 怎么判断一个对象是否能回收
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=78)
+5. 三色标记法
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=87)
+6. 一次完整的GC流程
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=85)
+7. 内存泄露怎么排查
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=86)
+(https://www.bilibili.com/video/BV1q84y1F7kJ/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
 ```
 ① 类怎么加载      → 类加载五步、双亲委派
 ② 内存怎么分区    → 堆 / 栈 / 元空间
