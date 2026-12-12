@@ -14,11 +14,6 @@ HashMap如何解决hash冲突
 HashMap啥时候扩容
 (https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=59)
 
-CopyOnWriteArrayList工作原理
-(https://www.bilibili.com/video/BV1yS411A7JT/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
-
-ConcurrentHashMap工作原理
-(https://www.bilibili.com/video/BV1QS4y1u7gG/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
 
 ```
 ① 底层怎么存      → 数组 vs 链表（ArrayList / LinkedList）

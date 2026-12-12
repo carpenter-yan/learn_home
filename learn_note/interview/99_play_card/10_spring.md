@@ -6,6 +6,7 @@
 single  prototype   web(request, session, global)
 
 2. spring中bean的生命周期
+(https://www.bilibili.com/video/BV12a411r75X/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
 
 3. @Autowire和@Resource区别
 (https://www.bilibili.com/video/BV1JL411C7Xv/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)

@@ -1,7 +1,4 @@
 # Java 并发 / 线程・10 张实战卡（按主线顺序）
-
-## 主线：多线程怎么安全高效地共享数据
-
 ```
 ① 线程怎么建和跑   → 线程状态、生命周期
 ② 共享变量怎么不出错 → JMM、volatile
@@ -44,6 +41,8 @@
 **项目钩子**
 
 - “用 jstack 看线程状态定位阻塞问题。”
+[线程生命周期](https://www.bilibili.com/video/BV1HxrrYaEhz/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
+[如何去中断线程](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=23)
 
 
 ### blocked 和 waiting 区别
@@ -145,6 +144,9 @@ RUNNABLE --wait()--> WAITING --notify()--> BLOCKED --抢到锁--> RUNNABLE
 **项目钩子**
 
 - “双重检查单例用 volatile 防止半初始化对象逸出。”
+[volatile有什么用](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=16)
+[对happen-before理解](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=37)
+
 
 ### 卡 3　synchronized 原理与锁升级　★★★★
 
@@ -183,6 +185,10 @@ RUNNABLE --wait()--> WAITING --notify()--> BLOCKED --抢到锁--> RUNNABLE
 **项目钩子**
 
 - “高并发计数器从 synchronized 换成 LongAdder。”
+
+[synchronized锁升级](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=24)
+[lock和synchronized区别](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=3)
+
 
 ### 卡 4　AQS　★★★★
 
@@ -230,7 +236,16 @@ RUNNABLE --wait()--> WAITING --notify()--> BLOCKED --抢到锁--> RUNNABLE
 - “CyclicBarrier 是循环栅栏，所有线程 `await`，到齐了一起走，**可以反复用，还能配 barrierAction**。”
 - “Semaphore 是信号量，控制同时访问的线程数，**acquire/release 可反复**。”
 - “本质区别：**Latch 是等‘事’完成、角色不对称；Barrier 是等‘人’到齐、角色对称**。”
-- “还有个常被说错的点：**CyclicBarrier 不是 AQS 实现的，它用的是 ReentrantLock + Condition**。”
+- “还有个常被说错的点：**CyclicBarrier 不是AQS实现的，它用的是 ReentrantLock + Condition**。”
+
+[谈谈你对AQS的理解](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=2)
+[reentrantLock原理](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=21)
+
+## 主线：多线程怎么安全高效地共享数据
+
+[什么是CompleteFuture](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=27)
+
+
 
 ### 卡 5　CAS 与 ABA　★★★★
 
@@ -262,6 +277,9 @@ RUNNABLE --wait()--> WAITING --notify()--> BLOCKED --抢到锁--> RUNNABLE
 **项目钩子**
 
 - “无锁队列 / 计数器优先用 LongAdder 而不是 AtomicLong。”
+
+[谈下cas机制](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=9)
+
 
 ### 卡 6　线程池核心参数与执行流程　★★★★
 
@@ -295,6 +313,8 @@ RUNNABLE --wait()--> WAITING --notify()--> BLOCKED --抢到锁--> RUNNABLE
 **项目钩子**
 
 - “线上线程池用 CallerRunsPolicy 做背压，避免任务丢失。”
+
+[简述一下线程池的原理](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=22)
 
 ### 卡 7　线程池大小怎么定　★★★
 
@@ -370,6 +390,7 @@ Executors 的问题不在这几个参数好不好，而在它把 “队列多深
 **项目钩子**
 
 - “请求上下文用 ThreadLocal，finally 里 remove，防止线程池复用污染。”
+[threadlocal是什么](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=17)
 
 ### 卡 9　并发容器与阻塞队列　★★★
 
@@ -405,6 +426,12 @@ Executors 的问题不在这几个参数好不好，而在它把 “队列多深
 
 - “线程池队列用有界 ArrayBlockingQueue + 拒绝策略做保护。”
 
+[什么是阻塞队列的有界和无界](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=7)
+[ConcurrentHashMap工作原理](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=8)
+[CopyOnWriteArrayList工作原理](https://www.bilibili.com/video/BV1yS411A7JT/?spm_id_from=333.337.search-card.all.click&vd_source=75a4ed7b3436f8f221b91c17423ede4d)
+[ArrayBlockingList](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=18)
+
+
 ### 卡 10　死锁　★★★
 
 **关键词**：四条件 / 循环等待 /jstack 排查
@@ -435,3 +462,4 @@ Executors 的问题不在这几个参数好不好，而在它把 “队列多深
 **项目钩子**
 
 - “转账场景固定按账户 ID 顺序加锁，避免 ABBA 死锁。”
+[死锁的产生的避免](https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=10)
