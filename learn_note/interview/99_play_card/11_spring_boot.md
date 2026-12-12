@@ -1,11 +1,11 @@
 ##  Spring Boot・6 张实战卡（社招高频版）
 
 1. 约定优于配置的理解
-
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=120)
 2. 自动装配机制
-
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=122)
 3. 如何理解starter
-
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=124)
 ### 主线：从敲下 main，到服务能对外接请求
 
 ```

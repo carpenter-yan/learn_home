@@ -1,5 +1,8 @@
 # Java IO + 序列化・10 张实战卡（按主线顺序）
 
+1. Java文件拷贝有几种方式
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=61)
+
 ---
 
 ## 主线：一次请求的一生

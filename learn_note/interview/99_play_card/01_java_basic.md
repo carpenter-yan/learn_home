@@ -1,5 +1,20 @@
 ## Java 基础・10 张实战卡（按主线顺序）
 
+对象创建过程
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=50)
+
+new String("abc")创建了几个对象
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=51)
+
+String StringBuffer StringBuilder区别
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=54)
+
+Integer和int的区别
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=66)
+
+为什么重新equals必须重写hashcode
+(https://www.bilibili.com/video/BV1w44y1w7Zh/?spm_id_from=333.788.videopod.episodes&vd_source=75a4ed7b3436f8f221b91c17423ede4d&p=70)
+
 ### 主线：一个对象的一生
 ```
 ① 对象怎么创建  → new String("abc") 为什么 2 个对象、拆装箱
